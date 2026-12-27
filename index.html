@@ -1,689 +1,241 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  
-  
-  <title>Hexo</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta property="og:type" content="website">
-<meta property="og:title" content="Hexo">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="John Doe">
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>紫阳公馆 - Just Utopian Now.</title><meta name="keywords" content="本质, 建构，社会，科学，历史, 哲学, 经济"><meta name="author" content="南宫魁"><meta name="copyright" content="南宫魁"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="这是一个所有人对所有人负责的世界，我们生活的每一个部分与他人同气连理，我们时间的每一个角落都与他人紧密相连，我们所见到所有悲伤，愤怒，失望，都来自于我们对自己生活中不公不义的纵容">
+<meta property="og:type" content="website">
+<meta property="og:title" content="紫阳公馆">
+<meta property="og:url" content="https://nangong-kui.github.io/index.html">
+<meta property="og:site_name" content="紫阳公馆">
+<meta property="og:description" content="这是一个所有人对所有人负责的世界，我们生活的每一个部分与他人同气连理，我们时间的每一个角落都与他人紧密相连，我们所见到所有悲伤，愤怒，失望，都来自于我们对自己生活中不公不义的纵容">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://s1.ax1x.com/2022/03/21/qurw8J.jpg">
+<meta property="article:author" content="南宫魁">
+<meta property="article:tag" content="本质, 建构，社会，科学，历史, 哲学, 经济">
 <meta name="twitter:card" content="summary">
-  
-    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
-  
-  
-    <link rel="shortcut icon" href="/favicon.png">
-  
-  
-  
-<link rel="stylesheet" href="/css/style.css">
+<meta name="twitter:image" content="https://s1.ax1x.com/2022/03/21/qurw8J.jpg"><link rel="shortcut icon" href="https://s1.ax1x.com/2022/03/21/qurw8J.jpg"><link rel="canonical" href="https://nangong-kui.github.io/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    jQuery: 'https://cdn.jsdelivr.net/npm/jquery@latest/dist/jquery.min.js',
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/justifiedGallery/dist/js/jquery.justifiedGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/justifiedGallery/dist/css/justifiedGallery.min.css'
+    },
+    fancybox: {
+      js: 'https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@latest/dist/jquery.fancybox.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@latest/dist/jquery.fancybox.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: true,
+  isanchor: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '紫阳公馆',
+  isPost: false,
+  isHome: true,
+  isHighlightShrink: false,
+  isToc: false,
+  postUpdate: '2026-12-27 22:23:07'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
 
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
   
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
     
-<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
-
-  
-  
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
-
-<meta name="generator" content="Hexo 8.1.2"></head>
-
-<body>
-  <div id="container">
-    <div id="wrap">
-      <header id="header">
-  <div id="banner"></div>
-  <div id="header-outer" class="outer">
-    <div id="header-title" class="inner">
-      <h1 id="logo-wrap">
-        <a href="/" id="logo">Hexo</a>
-      </h1>
-      
-    </div>
-    <div id="header-inner" class="inner">
-      <nav id="main-nav">
-        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
         
-          <a class="main-nav-link" href="/">Home</a>
-        
-          <a class="main-nav-link" href="/archives">Archives</a>
-        
-      </nav>
-      <nav id="sub-nav">
-        
-        
-          <a class="nav-icon" href="/atom.xml" title="RSS Feed"><span class="fa fa-rss"></span></a>
-        
-        <a class="nav-icon nav-search-btn" title="Search"><span class="fa fa-search"></span></a>
-      </nav>
-      <div id="search-form-wrap">
-        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
-      </div>
-    </div>
-  </div>
-</header>
-
-      <div class="outer">
-        <section id="main">
-  
-    <article id="post-Catch-the-moment" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2021/09/07/Catch-the-moment/" class="article-date">
-  <time class="dt-published" datetime="2021-09-06T16:00:00.000Z" itemprop="datePublished">2021-09-07</time>
-</a>
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
     
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2021/09/07/Catch-the-moment/">Catch the moment</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>依然是许久未曾有动笔的机会了吧，虽也有过几次写点什么的想法，但持续不了些许时日，便被湮灭在应试训练的汪洋大海之中，销声匿迹了。趁这次为自己的生日写几段话的机会，便来对近半年做一个总结罢。但即便如此，此刻的脑中仍是纷杂一片，也没有时间再去规整。因此这篇文章是在百忙之中抽出时间把一些随笔东拼西凑而成的，所以之于诸君而言，权且做班门弄斧，止增笑耳，还望海涵罢。</p>
-<p>回想起去年生日之事，仿佛刚刚过去不久，而事实上高中的又一个三分之一已然流逝。偶有闲余，也常常回想起过往之事，发现这一路上无论是被时局驱赶着东奔西跑，抑或是朝着“迷途”亦步亦趋，都很难，很不容易。有许多人想要回到过往去纠正一些过错，弥补一些遗憾，我打消了这个念头，因为我没有去再次面对过往之事的勇气，没有信心让世界因此而变得更加美好，况且我又怎样才能忍心将辛苦走到现时的一切抛弃呢？So，catch the moment！事实上，我要感谢过去的一切，感谢旧世界给予我存在于当下的机会。可旧世界已经死了，所以我活在当下，为了与旧世界挥手告别。</p>
-<p>在某个夜晚，我猛地惊醒。历史哪里容得我们挑三拣四，你只有硬着头皮去割舍，去撞击。要去和他们抢食，去抢占更多更好的资源，只会抱怨的不是革命者，而是小市民。如果导师们所教导的，不是无休止的逃避和咒诅现世，而是积极的实践与改变一切，那么这就会化成源源不断的前进的动力，使我比这片森林里最凶恶的野兽更加凶恶与野蛮，去更能奉献自我的地方发展我们的事业。</p>
-<p>如果小资的毒鸡汤、成功学也能做到感天动地的话，那么我们更加伟大的事业又何尝不能引导我们更加顽强和乐观的面对我们的生活呢？那么，重担就不能把我们压倒。</p>
-<p>三尺微命，一介书生。我能做的就是离开这个充斥着人情脉络和平缓生活节奏的松江畔，以更高的姿态闯进世界上最为复杂与罪恶的繁华都市中去，去周旋，去播撒，去发火。</p>
-<p>或许，因为同学间偶然的一句话语，我会再次陷入片刻的沉思，片刻的想起你，如果是你会如何看待这个问题呢。我会片刻的想起那些逃避早课的大学的哥哥们，片刻的想起和我一样坚定着理想的同志们，片刻的想起光辉美好的未来，然后投入到我所热忱的奋斗中去。</p>
-<p>我奋斗着，我想，大家也都在奋斗着，无论是为了朝圣的一厢情愿，抑或是主体的崇高抉择，终究是推动着我们的现世向着青草更青处漫溯。是啊，我们以必然的名义，走在自由的道路上。</p>
-<p>点到为止吧！庸人自扰自然一笑而过，喋血者倒在黎明前的黑夜，苟活者会依稀看见微茫的希望，而真的猛士，将更奋然而前行。呜呼！17岁大概就这样来临了吧。</p>
-<p>生日快乐，@暮雨@北极星小同学以及我</p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2021/09/07/Catch-the-moment/" data-id="cuid-jw1rFt4ym1zMHHFUTKxb" data-title="Catch the moment" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E7%94%9F%E6%97%A5/" rel="tag">生日</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-遗产" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2021/04/01/%E9%81%97%E4%BA%A7/" class="article-date">
-  <time class="dt-published" datetime="2021-03-31T16:00:00.000Z" itemprop="datePublished">2021-04-01</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2021/04/01/%E9%81%97%E4%BA%A7/">遗产</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>致XX同学写下的《那样的人》： </p>
-<p>​ Ps：这是一段比较较真的<strong>读后感</strong>，下面的正文恰有从盘古开天辟地写起之意，读起来可能会非常散，因为我写的时候脑子就很散，但算是句句未跑题，字字为解意吧，XD </p>
-<p>不论我们是否承认，现世并非从现时算起。 </p>
-<p>我们以为是我们用自作聪明的头脑虚设了这片时空意义上的孤岛，可随着渐渐长大，我们总有一天认识到，世界不是从我们诞生的那一刻起开始的，也不会在我们逝去后便草草结束。 </p>
-<p>现世不曾撰写历史，历史仍在造就现世。自出生伊始，历史的遗产便不断冲击着我们的视听，一个叫做中国的国家，一个嘈杂的社会，一个小小的家庭。我们曾一无所知，所需的仅仅是母亲的乳汁而已。 </p>
-<p>我也稍插入些我的故事，了做对XX一片赤诚的感激~ </p>
-<p>我的童年不很平静，生理上和心理上都是如此，那时的事却也不愿再提起。总之，我对周遭的世界并不很感兴趣，衣饱食暖足矣。相较于与人相处，我更喜欢同物打交道，小时候我想—— <em><strong>以后做个工程师吧！</strong></em> 至少，木材、金属和图纸不会对你发脾气。 </p>
-<p>然而社会属性不容许任何一个组成社会的人完全脱离他人而存在，在这片广袤的土地上，甚至容不下半寸绝对的私人领域。不喜欢和人打交道，将人际交涉权全盘让给他人的我，总是在人际交往中处于被支配的地位，这种支配有时甚至是暴力性质的。一昧的妥协与反抗之间，我选择了后者，或者说——我们。我们都不是优秀的人，甚至可以说有些许顽劣，有时也是让老师们头疼的存在。在那个小学校和那片充满是非的广场上，任凭各种流言蜚语在游荡，至少我们不再会被他人的意志所霸凌，不再容许顽劣之辈颐指气使。 </p>
-<p>我接触互联网较早，这使得我更早接触到一些新的理念、想法，因此我可以依托自己近乎疯狂的“想象力”成为一个小组织的领袖，我享受这种感觉，一切都可以在自己的谋划下有序的进行，不再有异议的声音出现。后来我知道，这种感觉便是“<strong>支配</strong> ”，它的宏观表现就是——<strong>权力</strong>。这种东西，存在于人的脑海中，起初你需要做的仅仅是在一个特定的环境下证明出你自己的能力，而在这之后，权力便会自我增殖，当两个人开始认同你之后，或许就会有五个人认同你……如此下去，你的能力仅作为权力的保证，却并不与其产生直接关系。此时权力的大小，不取决于支配者拥有多大的能力，而取决于被支配者陷入多深的被支配的幻觉。故而说，谁使他人产生了被支配的想象，谁就拥有了权力；谁使他人保证了被支配的想象，谁就保证了权力。 </p>
-<p>这是我曾经的愿望，支配一切与自己有关联的事物，这是一个很抽象且狂妄的梦想，然而，它的来源确是实实在在的自卑和不安全感。 </p>
-<p>为了那个不切实际的梦想，我拼力去了解世界的模样。意外的是，当我向世界迈去时，世界也开始向我走来。我曾因奇特的想法和创造力而引人注目，这引导我更加饥渴的想要去了解、洞察亘古绵今的一切。我热爱思考，有时却无奈走向偏执，我有过许多的偶像，雄姿英发的周公瑾，横扫欧陆的拿破仑……我曾在他们的身上看到期待的影子。 </p>
-<p>上初中的时候，我有很长一段时间不为同班同学所知，那时我身高一米五三，甚至没有我的女同桌高，平时也许总是沉默不语，可以说很难引起别人的注意。只有当期中考了班级第一名时，大家才知道有我这个人，而我也是第一次认识到，原来我可以成为那样的人，那是我开始塑造自己人格的第一夜。可是想让一个吊儿郎当的学混子蜕变成一个班级的领头羊，并不是一件容易的事。因此，在初中的前两个年头里，我便以忽上忽下的成绩紧绷着每一个老师的神经。 </p>
-<p>2017年，我在一名二战史朋友的推荐下，看了《那年那兔那些事儿》，那是一个根据近代中国历史改编的动画，曾深深触动着我的内心，尽管如今回首这段往事令人唏嘘不已，但欺骗不了自己的，是最初那刹那的感动：我们的征途是星辰大海！ </p>
-<p>令少年悸动的，不是一个民族的自救，不是什么大国间的博弈，或许他需要的仅仅是这样一个故事——<strong>故事的主人公曾平凡懦弱，备受欺凌，然而在数载的敲打磨砺之后，终究绽放了自己的光芒</strong>。或许那就是他毕生所愿，正是他不惜用牙齿和指尖所要捍卫的，尽管那只是一个天真美丽的童话。 </p>
-<blockquote>
-<p>我，是一个小粉红，</p>
-<p>既不粉，又不红。</p>
-<p>当我呐喊，我热爱我的祖国，</p>
-<p>我知道，这句话里没有祖国；</p>
-<p>当我铭记，我将热爱人民，</p>
-<p>我根本不知晓，谁是人民。</p>
-<p>我需要知道的仅有—— </p>
-<p>山的那面，是敌人； </p>
-<p>山的这面，是自己。</p>
-<p>要打倒敌人， </p>
-<p>为了保护自己。</p>
-</blockquote>
-<p>我喜欢画地图，讲讲历史趣闻，尽管这种东西与我的生活没有半点关系。一方面是对世界万千的屡屡盘问，另一方面是对周遭流行文化的无声反抗。那个时候，爱国远没有像现在这样颇在你我之间流行，当初中生的作文里尚且满是风花雪夜的时候，我正独自叙说着鸭绿江畔那些老掉牙的故事。 </p>
-<p>中考前夕，我认识了初中名列前茅的大部分人，也初次在这种群体中觅到自己的位置，大家都很优秀，都有自己的小世界，都站在文化的风口浪尖，这群人中的大多数都成为了我高中的同学，我高中的第一个学期是在满怀傲气中度过的。建国七十周年前后，我分别写下了最初版本的<a target="_blank" rel="noopener" href="https://nangong-kui.github.io/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/">《行者无疆》</a>和<a target="_blank" rel="noopener" href="https://nangong-kui.github.io/2019/10/04/%E9%82%A3%E6%8A%B9%E9%B2%9C%E7%BA%A2%E7%9A%84%E6%97%97%E5%B8%9C/">《那抹鲜红的旗帜》</a>，我想那是我恃傲的顶峰了。不过，也意味着美好的童话进入尾声，我必须开始以一个理性的姿态重新看待一切。马克思是一个熟悉而陌生的名字，那是第一个将梦击碎的人……当然，XX同学，至此我不再叙写，因为之后已不再是” <em>故事</em> ”，同时也考虑你的感受。 </p>
-<p>我想，我的想法发生了180°的翻转；不过我也想，或许一切从未改变。我只是开始思考敌人为何是敌人，权利的存在真的是理所当然的吗，人们所追求的究竟是什么。是的，当他发现故事的主人公并非那个真正值得同情的人，他的成功仅仅是为了使自己再去像自己遭受过的那样欺凌他人的时候，这个故事不过像垃圾桶里的废纸一样不值钱，这个主人公不过像一名脱光站在街上的娼妓一般滑稽可笑。 </p>
-<p>我们，是一个被叫做人的物种，这个名字使我们给自己起的。人是一种特殊的动物，动物是一种很特殊的生命体，生命体是宇宙中最特殊的物质集合体。我们之所以没有重返森林，是因为我们处在一个被叫做社会的地方，社会又是由人组成，是人这种特殊的物质结合体的特殊集合体，而人，亦或者说动物，亦或者说是生命体，要做的便是维持生命，直到其不再是生命。 </p>
-<p>我们的意识便在这种物质的集合体中逐渐地形成，瞧吧，事实摆在这里。我们可以用不到五年的时间，做到远古人类曾五十万年做不到的事。我们所接触到的不过两种东西：一种是普遍的物质——也就是我们常说的“物”，一种是特殊的物质——也就是人。人的特殊在于，人的意识具有自反性，便由此抽象出了我们的社会，当然这是建立在群体生活的物质基础上的。因此我们每个人都带有双重属性：作为普遍物质的“物”的人，即“自然的人”；作为特殊物质的“人”的人，即“社会的人”。 </p>
-<p>“社会的人”是一切社会关系总和的人格化。作为自然的人，用物质去创造新的物质，作为社会的人用由物质上升得到的意识来创造新的意识，并由此反作用于物质。法律、国家、家庭、权威便来自于后者，而作为特殊物质的“人”，其诞生的现实意义来自于物质发展过程中矛盾的特殊性，故其作为物质赖以继续发展的一种方法和手段，要服从于作为目的的具有普遍性的一般物质的发展规律。社会的人要服从于自然的人，否则就是病态吃人的社会生态，就是病态吃人的社会的人。 </p>
-<p>这种社会的人在我们可以考察的范围内，自原始氏族公社解体以来，其历史便都是阶级斗争的历史。一些人成为统治阶级，更多的人成为了被统治阶级。由此建立起的社会，国家是统治阶级维护自身利益所创造的暴力运作的机器，家庭是组成它的每一寸上皮组织，它的心脏便是物质的私有制（主要表现为生产资料的私有制）。 </p>
-<p>“<strong>这便是历史留给我们的遗产，因为这笔遗产的存在，历史尚未完全成为历史。</strong> ”</p>
-<p>这就是嗷嗷待哺的你我潜移默化中接受的一笔遗产，或是不以为然的，或是无可奈何的。这种遗产，成为了如今关于你我应试教育与关于高考恶魔的神话的原始动机。</p>
-<p>至于他们内在的运行逻辑，以及许许多多等待解答的疑惑，那是许多先贤都在探讨的东西，而不是我今天就一定要施加给你的什么什么。 </p>
-<p>想了很久很久，也写了很多很多，我想说的是，我们不仅要对自己负责，也要对周遭的一切负责。当我们思考时，我们以为我们以为的就真的是我们以为的吗？不，那是遗产的一部分。它正攥在你我的手上，如何看待这一切，又将带其何去何从，这是我们应该要思考的问题。不能自以为然，这是我们青年经常犯的错误，我们总是有所认为，并居高自傲，要学会谦卑，也要学会坦然，这是我们万无一失的法宝。谦卑的看待周遭的一切，坦然的面对我们的遗产。思考，不停地思考，看看我们的世界。 </p>
-<p>最后我想，教师、画家以及其他种种，都有这它们各自非常棒的价值所在。人在世，为我们的世界有哪怕一丝丝的突破，平生之愿足矣。我也有自己看待这笔遗产的方式，并下定决心用一生的时间来改造它，或许我们的子孙也会为今日你我的愚拙和粗鄙而惊讶吧，但我相信他们会因此正确面对我们留下的遗产，正像我们正确的批判继承前人的遗产一样。<strong>愿你我在批判和自我批判之中，找到自己想成为的《那样的人》。</strong></p>
-<p>有诗为证，诗曰： </p>
-<blockquote>
-<p>白日不到处，青春恰自来。</p>
-<p>苔花如米小，也学牡丹开。</p>
-</blockquote>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2021/04/01/%E9%81%97%E4%BA%A7/" data-id="cuid6s_LPMQTXgm78nMEB4yKv" data-title="遗产" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%80%9D%E6%83%B3%E8%BD%AC%E5%8F%98/" rel="tag">思想转变</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%9D%82%E8%AE%B0/" rel="tag">杂记</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-星·火" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2020/12/26/%E6%98%9F%C2%B7%E7%81%AB/" class="article-date">
-  <time class="dt-published" datetime="2020-12-25T16:00:00.000Z" itemprop="datePublished">2020-12-26</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%91%98%E5%BD%95%E9%9B%86/">摘录集</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2020/12/26/%E6%98%9F%C2%B7%E7%81%AB/">星·火</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <blockquote>
-<p>把一些偶然从脑海中萌生的想法汇集到这里，就形成了这个摘录集。至于题目，取得是毛泽东的文章《星星之火，可以燎原》中的星火二字，算是送给亲爱的教员的一份小小的生日礼物。——题记</p>
-</blockquote>
-<p>1、星和火是什么关系？好像是星点燃了火。真的是这样吗？不完全是，如果是星自己点燃了火，想必宇宙间早已是一片火海，然而并没有。于是说，是星诱导火点燃了火，是火点燃了自己，而星只是外界诱因，是激化这一矛盾的临门一脚。火是不能去指望星的，否则火便不能长久，火必须去扬弃自己，直到遇火则星，遇星便火，方才是火的胜利。 </p>
-<p>2、星难道忘记它曾是火吗？星说，无星难有火。非也，无火不成星。如果有哪一颗星高傲地叫嚷道：“我不需要火的存在！”那么，我们很期待热寂到来的那一天。 </p>
-<p>3、放眼宇宙，存在三个阶段：一是权衡，二是抗衡，三是交衡。<strong>权衡</strong>，火广泛地依托星而存在，星这种能够驾驭火的幻觉，被称为“ <em>权</em> ”，在这一存在局限性的系统中，星似乎能左右火的去留、生死，召之即来挥之即去，可真的如此放肆的星总是难免招致玩火自焚的灾厄；<strong>抗衡</strong>，它一次次带来星的毁灭与新生，星的使命便是推动或保持星的发展，正是这种永不磨灭的使命渐渐敲响了它自己的丧钟，它依托“ <em>权</em> ”掌控着火为其自身的利益服务的时候，或许没能想到火也在逐步瓦解它，“ <em>权</em> ”的作用过程，即是“ <em>权</em> ”逐渐被瓦解的过程，这种过程来自火的抗衡，这种抗衡打破了旧的稳态，并将很快创造出新的稳态；在抗衡和权衡交替上演的过程中，既有同一性，循环往复，周而复始，又有差异性（<em>difference</em>），这不断运动着的差异便是星的靡乱和衰减，星在一次次殒命和新生之后，它发现自己愈发虚弱了，这种虚弱并不是由于火的丧失，相反火却愈发旺盛，它渐渐拥有一切，它渐渐一无所有，当星火之间在无什么不同之时，火的“ <em>先验统觉</em> ”——星便是火，火便是星，火与其自身的矛盾达到了一个绝对的稳态——<strong>交衡</strong>。</p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2020/12/26/%E6%98%9F%C2%B7%E7%81%AB/" data-id="cuidS7X1UIuys2Qo0Ue-p4uWm" data-title="星·火" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E4%B8%96%E7%95%8C%E8%A7%82/" rel="tag">世界观</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%80%9D%E8%BE%A8/" rel="tag">思辨</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-南宫魁的三重定义" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/" class="article-date">
-  <time class="dt-published" datetime="2020-09-16T16:00:00.000Z" itemprop="datePublished">2020-09-17</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/">南宫魁的三重定义</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>“南宫魁”这个昵称从我脑海中迸发出来的那一个瞬间其实距今还并非很久远，但我希望它能够陪我度过更加漫长的人生。 </p>
-<p>其实最初选定“南宫魁”时的动机是很单纯的，说成是机缘巧合也不为过，后来胡思乱想的时候方才惊愕地发现这个名字可以与我有着如此千丝万缕的联系，经整理后可以大体上引申出三个定义： </p>
-<h2 id="七月兰秋，八月南宫"><a href="#七月兰秋，八月南宫" class="headerlink" title="七月兰秋，八月南宫"></a>七月兰秋，八月南宫</h2><p>1-古人为了赋诗作词的意境之美，在语言学方面下了不小的功夫。向来有一月首阳，二月绀香，三月莺时，四月槐序，五月鸣蜩，六月季夏，七月兰秋，八月南宫……之说法，吾辈夏历生日即位八月初一，故取南宫在首，魁者则取初一之意，故称：南宫魁 </p>
-<h2 id="南宫者，权也，衡也"><a href="#南宫者，权也，衡也" class="headerlink" title="南宫者，权也，衡也"></a>南宫者，权也，衡也</h2><p>2-《史记·天官书》有云：南宫朱鸟：权、衡。衡，太微，三光之廷。又“轩辕为权，太微为衡”，张氏便发源于轩辕氏，黄帝之后裔；而太微位于北斗之南，寓意“北中之南”，与吾辈处境相仿，且其包含有室女、后发、狮子等星座，而吾辈正是室女座。 </p>
-<h2 id="照耀世界的魁星"><a href="#照耀世界的魁星" class="headerlink" title="照耀世界的魁星"></a>照耀世界的魁星</h2><p>3-与之前的昵称有关。我曾用昵称为“第二颗北极星”（or Jelam·Whiter），而“魁”本意为魁星，同奎星，于是便形成了工整的对仗。南对北，宫对极，星对魁，北极星对南宫魁。同时，“第二颗北极星”寓意成为第二个恒定着的遥望世界的存在，而“魁”恰好寓意“第一个”，代表从此不做其它的第二，只做第一个自己。同时，吾辈是申年（2004）申日（9.14）申时（16时）生人，其一，“申”同为上海的别称，代表着我过去的出处与未来的去处；其二是延伸不断，一脉相承，因此星魁之间恰有继往开来，政启新篇之意。 </p>
-<p><em>最后感谢你看到这里，祝你在崭新的农八月里奋勇夺魁！祝我自己生日快乐…（小声</em></p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/" data-id="cuidwAFFog7qCztO7MacfRV_-" data-title="南宫魁的三重定义" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%98%B5%E7%A7%B0/" rel="tag">昵称</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%A2%A6%E6%83%B3/" rel="tag">梦想</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E7%94%9F%E6%97%A5/" rel="tag">生日</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-落魄的波雅尔" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2019/12/21/%E8%90%BD%E9%AD%84%E7%9A%84%E6%B3%A2%E9%9B%85%E5%B0%94/" class="article-date">
-  <time class="dt-published" datetime="2019-12-20T16:00:00.000Z" itemprop="datePublished">2019-12-21</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%9D%82%E6%96%87/">杂文</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2019/12/21/%E8%90%BD%E9%AD%84%E7%9A%84%E6%B3%A2%E9%9B%85%E5%B0%94/">落魄的波雅尔</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>这是我来到崇德A班的第一个星期，无论是从心理上还是从心理上，都感到无比的疲惫。 </p>
-<p>且先不说对于新环境的适应问题，壹贰班的同学们是相互认识的，我们都在同一师门下，亲密无间，没有什么你我之分。</p>
-<p>最近一周，我总感觉有诸多身体上的不适，起床时眼花、没有胃口；上午便饿的肚子生疼，然而瞪着手里的面包还是下不去口；中午午睡也睡不着，听音乐闹心，不听音乐也闹心；下午总是觉得四肢有酸胀感，而且越敲越疼；晚自习时总感觉胸闷，像是心脏着火一样。</p>
-<p>然而这些我仍可以忍受，毕竟高压环境下总是会发生剧烈的化学反应。可令我真正不安的是，“歧化”现象再度找上门来了。</p>
-<p>之前便也提到过“他”，那时“他”确实能帮我不少忙，可这次“他”让我遭受了不少麻烦。有时我闲着没事的时候就会莫名其妙的生气，看见谁都想骂，可我还是可以竭力控制住自己（上次对小学同学大发雷霆纯属意外）。有时面部的神态表情就会变得极度的狰狞，而这确实“吓”到了个别同学，在这一周时间里与“个别”同学的相处变得十分尴尬，尤其是在如此“挤”密的A班，目光偶然间碰撞在一起，是一个巨大的白眼，我就知道这肯定也是我之前造的孽了。</p>
-<p>可是，我的词典里真的不存在类似于“对不起”这样的词汇啊，因为那不仅毫无意义，对既定事实于事无补，而且那是一种懦弱无能、逃避责任的表现，换来的那一声“没关系”更是无稽之谈，事件一旦被人为的作用，就必定会在现实的某个次位面上映射出一个投影。与其立下虚伪的誓言，不如将歉意深埋心底，减轻后续影响，让时间来说明一切、解决一切。</p>
-<p>在这座舞台上，你尚且难以定位我的形象，你们千奇百异，我也就各不相同。我做的一切，都是有着强烈的目的导向的，一是尽量丰满我在你们心目中的形象，编织出一个（或许是数个）“人设”，为此我撒了不少谎，做了不少仅你们认为有趣的事，哄着你们载我度过前半生；二是为后半生打下基础，努力探求事物的本质，那些才是我活着的全部意义。所以，请不要窥探面具后真实的灵魂，那里的虚妄、凄凉、萧瑟真的会让你感到失望，还有可能影响到你那极易被推翻的人生价值取向。可这就是my real soul，一个不择手段、不分善恶、不论是非地去探求事物本质与真相的cold soul。</p>
-<p>嗯，还是依照惯例，用一些你们喜欢的句子来结束这篇在我人生中可能很难被铭记的微不足道的“周記”：“随风摇摆是一种优秀的能力，而从一而终也是一种可贵的品质，后者可能会招致毁灭，却也能诞生奇迹，愿我们走到路的尽头时，都不会后悔。与狼共舞，尊重哪怕是他面具上的笑脸，让我们互相尊重，在这悠扬美妙的旋律中，享受当下片刻的灯红酒绿，岂不美哉？”</p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2019/12/21/%E8%90%BD%E9%AD%84%E7%9A%84%E6%B3%A2%E9%9B%85%E5%B0%94/" data-id="cuidJfZCIWKfBC5ZQsaUBUw4Q" data-title="落魄的波雅尔" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%A0%A1%E5%9B%AD%E6%97%A5%E5%B8%B8/" rel="tag">校园日常</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-别了，“布尔乔亚”" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2019/12/12/%E5%88%AB%E4%BA%86%EF%BC%8C%E2%80%9C%E5%B8%83%E5%B0%94%E4%B9%94%E4%BA%9A%E2%80%9D/" class="article-date">
-  <time class="dt-published" datetime="2019-12-11T16:00:00.000Z" itemprop="datePublished">2019-12-12</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2019/12/12/%E5%88%AB%E4%BA%86%EF%BC%8C%E2%80%9C%E5%B8%83%E5%B0%94%E4%B9%94%E4%BA%9A%E2%80%9D/">别了，“布尔乔亚”</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <blockquote>
-<p><em>——致十二月不复存在的那些事物</em></p>
-</blockquote>
-<p>会议室内，气氛严肃而沉重，这使得本就寒冷的房间里徒增了一丝凉意。12月11日，这一天在第五中学校园内的某个角落中，“肉食者”的落槌声像是一发榴弹炮，它即将在24小时之内击碎两个班级，击穿一个时代。 </p>
-<p>消息总是要比行动快得多的，这是人类社会亘古不变的真理。从早晨起，二班就被令人窒息的乌云笼罩着，那其中包含着压抑、紧张、焦虑以及矛盾……“人人生而平等，他们从造物主那里获得了无法被剥夺的权利。”可当真到了这种时刻，每个人的心思又是很难彼此平等的。 </p>
-<p>“我们有两个计划：A计划是把年级前三十名汇聚到一起，组成新的一班；B计划是将两个试点班重组，并引入一名新同学，由成绩划分为崇德A、B班。前者由于多数人的反对，我们只能采用后者。”他们这样说。“社会总是在变革中不断进步和发展的，集体利益总是被要求高于个人利益的，而在前进的路上，必要的牺牲是在所难免的。” </p>
-<p>下午，一、二班的“波雅尔”们被安排在报告厅开会，我们知晓这次改革运动对于整个高一年组，甚至整个第五中学的战略建设都具有深远的意义。可是，当不可一世的路易十六遭遇到全副武装的革命军时，他也难免会在瓦雷纳的夜晚彻夜难眠，这是时代的大潮流中，我们这些羸弱的个人情感与其碰撞产生的一丝火花而已。更何况坐在这里的60个人，他们不是真正的波雅尔，只是被称作波雅尔的尚且半青半熟的少年，想必眼泪是可以被原谅的。下午14：30，波雅尔们默默从会议室走出（此刻他们已经不完全是波雅尔了）。“呦，老同学，你们一二班又开会了？”“再没有什么一二班了，我亲爱的先生，以后也是，自2019年12月12日起，马尔科夫链上再不会遭遇到这个名词了。” </p>
-<p>回到班级时，别离的笙箫悄悄奏响了，<strong>可这该死的雨呵，它一直下个不停！</strong> 离别者沉默着走上讲台，他奋力在黑板上写下：”别了， <em>小</em> 布尔乔亚！“他和他们走了，一路不曾回头。 </p>
-<p>他们也这样说;”午夜的钟声已然敲响，只是不晓得这丧钟为谁而鸣。”至少现在世界上的某个地方是午夜，所以这句话没有错罢。命运的齿轮一旦运作，除非彻底风化腐蚀，否则永远都不会停下来，更不可能因为某个人的悲痛与绝望而于心不忍，<strong>12日的月亮落下，13日的太阳就会升起，阳光将重新洒满这座校园，同学们仍在这片草坪上嬉戏……</strong></p>
-<blockquote>
-<p>​ 無名社 南宮魁 </p>
-<p>​ 2019.12.12 電</p>
-</blockquote>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2019/12/12/%E5%88%AB%E4%BA%86%EF%BC%8C%E2%80%9C%E5%B8%83%E5%B0%94%E4%B9%94%E4%BA%9A%E2%80%9D/" data-id="cuidbqg69vDzCk7jlXpMNDUoL" data-title="别了，“布尔乔亚”" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B/" rel="tag">心路历程</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%A0%A1%E5%9B%AD%E6%97%A5%E5%B8%B8/" rel="tag">校园日常</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-贰零贰贰，申沪（节选）" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2019/11/22/%E8%B4%B0%E9%9B%B6%E8%B4%B0%E8%B4%B0%EF%BC%8C%E7%94%B3%E6%B2%AA%EF%BC%88%E8%8A%82%E9%80%89%EF%BC%89/" class="article-date">
-  <time class="dt-published" datetime="2019-11-21T16:00:00.000Z" itemprop="datePublished">2019-11-22</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2019/11/22/%E8%B4%B0%E9%9B%B6%E8%B4%B0%E8%B4%B0%EF%BC%8C%E7%94%B3%E6%B2%AA%EF%BC%88%E8%8A%82%E9%80%89%EF%BC%89/">贰零贰贰，申沪（节选）</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>申沪者，九州之名都也。处扬子江口岸，北通江淮，南抵闽浙，居东海之滨而亦可通川渝，实乃九霄恩赐之宝地也。 </p>
-<p>忆往昔之时，吴楚皆为南越之地，人烟稀少而不通礼乐，中原之士皆鄙之。然自汉末魏晋始，先有孙氏父兄教化黎庶，而后司马临建康治半壁江山。时逢五胡乱华之际，汉人皆渡江南迁，方有今日之秀丽江南也。余杭乃富族商贾之仙境，金陵亦为六朝天子倾爱之古都。 </p>
-<p>宋明之时，东海之滨渐为洲陆，是以唐古拉之山石聚沉此处之缘也。渔人往来，皆乘其便，实乃得天独厚之**“扈”** 地，故名曰： <em><strong>申沪</strong></em>。清末洋夷屡窥此地，争相划分租借，设馆建场，数十载后，因其实为良港，后又有列强资助，故成天下第一都也，名曰：上海。纸醉金迷，奢靡浮华，故时人曰：十里洋场不夜天，灯红酒绿难自眠。</p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2019/11/22/%E8%B4%B0%E9%9B%B6%E8%B4%B0%E8%B4%B0%EF%BC%8C%E7%94%B3%E6%B2%AA%EF%BC%88%E8%8A%82%E9%80%89%EF%BC%89/" data-id="cuiddvnXCQm4qVDWW0Tie6m3t" data-title="贰零贰贰，申沪（节选）" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B/" rel="tag">心路历程</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-“歧化”现象" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2019/11/08/%E2%80%9C%E6%AD%A7%E5%8C%96%E2%80%9D%E7%8E%B0%E8%B1%A1/" class="article-date">
-  <time class="dt-published" datetime="2019-11-07T16:00:00.000Z" itemprop="datePublished">2019-11-08</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2019/11/08/%E2%80%9C%E6%AD%A7%E5%8C%96%E2%80%9D%E7%8E%B0%E8%B1%A1/">“歧化”现象</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>今天是己亥年十月十三，我开始注意到<strong>它</strong> 了。 </p>
-<p>最开始我只是以为那只是因为我情绪太激动了，毕竟我向来都是喜怒形于色的，不仅如此，有时还会把这种情绪夸大地表现出来。可是最近越来越频繁的从脑海中蹦出来的偏离了主义的异端想法却让我意识到了事实并非如此简单。 </p>
-<p>前几日我还是可以抑制住的，那些“贪婪”“嫉妒”“憎恨”“欺骗”的肮脏的想法，可最近事态愈发严重起来，我很难控制住这些想法，有时还会脱口而出，造成了不少麻烦；有时我还会使我本来要表达的意思掺杂有这种想法表达出来，尽管那不是我的本意（<em>可那却又似乎是我的想法</em>），或许是另一个它与我同居在这里，但我并不完全晓得。 </p>
-<p>心理学上是有这么一个名词叫人格分裂，但我又觉得那很难与我的经历相匹配，前者是随机的，而后者却是<strong>条件性</strong> 的，甚至可以说是<strong>自发的</strong> 和<strong>可控的</strong>，我暂且称之为 <em><strong>“歧化”现象</strong></em>。 </p>
-<p>我不可以断定这是一件坏事，尽管它常常给我带来很多麻烦，排除脑中分泌多巴胺使我很爽这一点外，有它在的时候，我似乎拥有了一种平时所不具备的注意力和洞察力，明明是情绪特别激动的时候，内心却可以做到毫无波澜，这是其一：在这种情况下，我犹可以获得极佳的决策能力，对于处理较复杂又惹人心烦的人际关系效果极佳，是的，尽管那常常给我带来很多麻烦。 </p>
-<p>现在我着实不确定它的存在是好是坏，或许我可以调理下我们之间的关系，这带来的效益将会是不可估量的。反之，如若这台大脑中的知识储备和社会关系令它肆意利用的话，将会造成极大的社会隐患。 </p>
-<p>总之，我会继续观察。</p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2019/11/08/%E2%80%9C%E6%AD%A7%E5%8C%96%E2%80%9D%E7%8E%B0%E8%B1%A1/" data-id="cuid52Xb1hPQiIBBFM3s7dmCX" data-title="“歧化”现象" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B/" rel="tag">心路历程</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-    <article id="post-行者无疆" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/" class="article-date">
-  <time class="dt-published" datetime="2019-09-15T16:00:00.000Z" itemprop="datePublished">2019-09-16</time>
-</a>
-    
-  <div class="article-category">
-    <a class="article-category-link" href="/categories/%E6%96%87%E7%AB%A0/">文章</a>
-  </div>
-
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/">行者无疆</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <blockquote>
-<p><em>最初，没有人在意这场灾难，这不过是一场山火，一次旱灾，一个物种的灭绝，一座城市的消失。直到这场灾难和每个人息息相关。</em></p>
-<p><em><strong>——题记</strong></em></p>
-</blockquote>
-        
-          <p class="article-more-link">
-            <a href="/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/" data-id="cuid0OyxVv4WEMQb5GIRQouq5" data-title="行者无疆" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E4%BA%BA%E7%B1%BB%E6%96%87%E6%98%8E/" rel="tag">人类文明</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%BE%81%E9%80%94/" rel="tag">征途</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%80%9D%E8%80%83/" rel="tag">思考</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-
-
-</section>
-        
-          <aside id="sidebar">
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Categories</h3>
-    <div class="widget">
-      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/%E6%91%98%E5%BD%95%E9%9B%86/">摘录集</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E6%96%87%E7%AB%A0/">文章</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E6%9D%82%E6%96%87/">杂文</a></li><li class="category-list-item"><a class="category-list-link" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Tags</h3>
-    <div class="widget">
-      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E4%B8%96%E7%95%8C%E8%A7%82/" rel="tag">世界观</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E4%BA%BA%E7%B1%BB%E6%96%87%E6%98%8E/" rel="tag">人类文明</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%BE%81%E9%80%94/" rel="tag">征途</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B/" rel="tag">心路历程</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%80%9D%E6%83%B3%E8%BD%AC%E5%8F%98/" rel="tag">思想转变</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%80%9D%E8%80%83/" rel="tag">思考</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%80%9D%E8%BE%A8/" rel="tag">思辨</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%98%B5%E7%A7%B0/" rel="tag">昵称</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%9D%82%E8%AE%B0/" rel="tag">杂记</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%A0%A1%E5%9B%AD%E6%97%A5%E5%B8%B8/" rel="tag">校园日常</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%A2%A6%E6%83%B3/" rel="tag">梦想</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E7%94%9F%E6%97%A5/" rel="tag">生日</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Tag Cloud</h3>
-    <div class="widget tagcloud">
-      <a href="/tags/%E4%B8%96%E7%95%8C%E8%A7%82/" style="font-size: 10px;">世界观</a> <a href="/tags/%E4%BA%BA%E7%B1%BB%E6%96%87%E6%98%8E/" style="font-size: 10px;">人类文明</a> <a href="/tags/%E5%BE%81%E9%80%94/" style="font-size: 10px;">征途</a> <a href="/tags/%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B/" style="font-size: 20px;">心路历程</a> <a href="/tags/%E6%80%9D%E6%83%B3%E8%BD%AC%E5%8F%98/" style="font-size: 10px;">思想转变</a> <a href="/tags/%E6%80%9D%E8%80%83/" style="font-size: 10px;">思考</a> <a href="/tags/%E6%80%9D%E8%BE%A8/" style="font-size: 10px;">思辨</a> <a href="/tags/%E6%98%B5%E7%A7%B0/" style="font-size: 10px;">昵称</a> <a href="/tags/%E6%9D%82%E8%AE%B0/" style="font-size: 10px;">杂记</a> <a href="/tags/%E6%A0%A1%E5%9B%AD%E6%97%A5%E5%B8%B8/" style="font-size: 15px;">校园日常</a> <a href="/tags/%E6%A2%A6%E6%83%B3/" style="font-size: 10px;">梦想</a> <a href="/tags/%E7%94%9F%E6%97%A5/" style="font-size: 15px;">生日</a>
-    </div>
-  </div>
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Archives</h3>
-    <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/09/">September 2021</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2021/04/">April 2021</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2020/12/">December 2020</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2020/09/">September 2020</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/12/">December 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/11/">November 2019</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2019/09/">September 2019</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Recent Posts</h3>
-    <div class="widget">
-      <ul>
-        
-          <li>
-            <a href="/2021/09/07/Catch-the-moment/">Catch the moment</a>
-          </li>
-        
-          <li>
-            <a href="/2021/04/01/%E9%81%97%E4%BA%A7/">遗产</a>
-          </li>
-        
-          <li>
-            <a href="/2020/12/26/%E6%98%9F%C2%B7%E7%81%AB/">星·火</a>
-          </li>
-        
-          <li>
-            <a href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/">南宫魁的三重定义</a>
-          </li>
-        
-          <li>
-            <a href="/2019/12/21/%E8%90%BD%E9%AD%84%E7%9A%84%E6%B3%A2%E9%9B%85%E5%B0%94/">落魄的波雅尔</a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  
-</aside>
-        
-      </div>
-      <footer id="footer">
-  
-  <div class="outer">
-    <div id="footer-info" class="inner">
-      
-      &copy; 2026 John Doe<br>
-      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
-    </div>
-  </div>
-</footer>
-
-    </div>
-    <nav id="mobile-nav">
-  
-    <a href="/" class="mobile-nav-link">Home</a>
-  
-    <a href="/archives" class="mobile-nav-link">Archives</a>
-  
-</nav>
-    
-
-
-<script src="/js/jquery-3.6.4.min.js"></script>
-
-
-
-  
-<script src="/fancybox/jquery.fancybox.min.js"></script>
-
-
-
-
-<script src="/js/script.js"></script>
-
-
-
-
-
-  </div>
-</body>
-</html>
+    const detectApple = () => {
+      if (GLOBAL_CONFIG_SITE.isHome && /iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.0"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s1.ax1x.com/2022/03/21/qurw8J.jpg" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data"><div class="data-item is-center"><div class="data-item-link"><a href="/archives/"><div class="headline">文章</div><div class="length-num">10</div></a></div></div><div class="data-item is-center"><div class="data-item-link"><a href="/tags/"><div class="headline">标签</div><div class="length-num">8</div></a></div></div><div class="data-item is-center"><div class="data-item-link"><a href="/categories/"><div class="headline">分类</div><div class="length-num">4</div></a></div></div></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 文章&amp;杂谈</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友情链接</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="full_page" id="page-header" style="background-image: url('https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg')"><nav id="nav"><span id="blog_name"><a id="site-name" href="/">紫阳公馆</a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 文章&amp;杂谈</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友情链接</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div><div id="toggle-menu"><a class="site-page"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="site-info"><h1 id="site-title">紫阳公馆</h1><div id="site-subtitle"><span id="subtitle"></span></div><div id="site_social_icons"><a class="social-icon" href="https://music.163.com/#/user/home?id=383814892" target="_blank" title="网易云音乐"><i class="fas fa-music"></i></a><a class="social-icon" href="https://space.bilibili.com/31944782" target="_blank" title="Bilbili"><i class="fas fa-video"></i></a></div></div><div id="scroll-down"><i class="fas fa-angle-down scroll-down-effects"></i></div></header><main class="layout" id="content-inner"><div class="recent-posts" id="recent-posts"><div class="recent-post-item"><div class="post_cover left_radius"><a href="/2026/12/27/%E9%81%97%E4%BA%A7/" title="无题">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="无题"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/12/27/%E9%81%97%E4%BA%A7/" title="无题">无题</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-27T13:37:39.886Z" title="发表于 2026-12-27 21:37:39">2026-12-27</time></span></div><div class="content">-–
+title: “遗产”date: 2021-04-01 00:00:00categories:
+
+“杂文”tags:
+“思想转变”
+“杂记”cover: “https://z3.ax1x.com/2021/04/03/cnQXa6.jpg&quot;
+
+-–
+致XX同学写下的《那样的人》：
+不论我们是否承认，现世并非从现时算起。
+我们以为是我们用自作聪明的头脑虚设了这片时空意义上的孤岛，可随着渐渐长大，我们总有一天认识到，世界不是从我们诞生的那一刻起开始的，也不会在我们逝去后便草草结束。
+现世不曾撰写历史，历史仍在造就现世。自出生伊始，历史的遗产便不断冲击着我们的视听，一个叫做中国的国家，一个嘈杂的社会，一个小小的家庭。我们曾一无所知，所需的仅仅是母亲的怀抱而已。
+……
+我的童年不很平静，生理上和心理上都是如此，那时的事却也不愿再提起。总之，我对周遭的世界并不很感兴趣，衣饱食暖足矣。相较于与人相处，我更喜欢同物打交道，小时候我想——以后做个工程师吧！至少，木材、金属和图纸不会对你发脾气。
+……
+我接触互联网较早，这使得我更早接触到一些新的理念、想法，因此我可以依托自己近乎疯狂的“ ...</div></div></div><div class="recent-post-item"><div class="post_cover right_radius"><a href="/2026/12/27/%E6%98%9F%C2%B7%E7%81%AB/" title="无题">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="无题"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/12/27/%E6%98%9F%C2%B7%E7%81%AB/" title="无题">无题</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-27T13:37:39.870Z" title="发表于 2026-12-27 21:37:39">2026-12-27</time></span></div><div class="content">-–
+title: “星·火”date: 2020-12-26 00:00:00categories:
+
+“摘录集”tags:
+“思辨”
+“世界观”cover: “https://s3.ax1x.com/2021/01/07/smoPsS.jpg&quot;
+
+-–
+把一些偶然从脑海中萌生的想法汇集到这里，就形成了这个摘录集。至于题目，取得是星星之火，可以燎原中的星火二字。——题记
+1、星和火是什么关系？好像是星点燃了火。真的是这样吗？不完全是，如果是星自己点燃了火，想必宇宙间早已是一片火海，然而并没有。于是说，是星诱导火点燃了火，是火点燃了自己，而星只是外界诱因，是激化这一矛盾的临门一脚。火是不能去指望星的，否则火便不能长久，火必须去扬弃自己，直到遇火则星，遇星便火，方才是火的胜利。
+2、星难道忘记它曾是火吗？星说，无星难有火。非也，无火不成星。如果有哪一颗星高傲地叫嚷道：“我不需要火的存在！”那么，我们很期待热寂到来的那一天。
+3、放眼宇宙，存在三个阶段：一是权衡，二是抗衡，三是交衡。权衡，火广泛地依托星而存在，星这种能够驾驭火的幻觉，被称为“权”，在这一存在局限性的系统中，星似乎 ...</div></div></div><div class="recent-post-item"><div class="post_cover left_radius"><a href="/2026/12/27/Catch-the-moment/" title="无题">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="无题"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/12/27/Catch-the-moment/" title="无题">无题</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-27T13:37:39.821Z" title="发表于 2026-12-27 21:37:39">2026-12-27</time></span></div><div class="content">-–
+title: “Catch the moment”date: 2021-09-07 00:00:00tags:
+
+“生日”cover: “https://s1.ax1x.com/2022/03/21/quyVk8.jpg&quot;
+
+-–
+依然是许久未曾有动笔的机会了吧，虽也有过几次写点什么的想法，但持续不了些许时日，便被湮灭在应试训练的汪洋大海之中，销声匿迹了。趁这次为自己的生日写几段话的机会，便来对近半年做一个总结罢。但即便如此，此刻的脑中仍是纷杂一片，也没有时间再去规整。因此这篇文章是在百忙之中抽出时间把一些随笔东拼西凑而成的，所以之于诸君而言，权且做班门弄斧，止增笑耳，还望海涵罢。回想起去年生日之事，仿佛刚刚过去不久，而事实上高中的又一个三分之一已然流逝。偶有闲余，也常常回想起过往之事，发现这一路上无论是被时局驱赶着东奔西跑，抑或是朝着“迷途”亦步亦趋，都很难，很不容易。有许多人想要回到过往去纠正一些过错，弥补一些遗憾，我打消了这个念头，因为我没有去再次面对过往之事的勇气，没有信心让世界因此而变得更加美好，况且我又怎样才能忍心将辛苦走到现时的一切抛弃呢？So，catch ...</div></div></div><div class="recent-post-item"><div class="post_cover right_radius"><a href="/2021/12/26/%E5%A6%82%E6%9E%9C/" title="如果">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="如果"></a></div><div class="recent-post-info"><a class="article-title" href="/2021/12/26/%E5%A6%82%E6%9E%9C/" title="如果">如果</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2021-12-25T16:00:00.000Z" title="发表于 2021-12-26 00:00:00">2021-12-26</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E8%AF%97%E6%AD%8C/">诗歌</a></span></div><div class="content">如果，你在书中看到我的名字，请不要诵读，我不在那里。我是寒冬中的一束腊梅，点缀着肃杀的神州。……如果，你在路旁瞥到我的名字，请不要驻足，我不在那里，我是深海中的一片逆浪，搏斗着沉寂的洋流。……如果，你在颂歌里听到我的名字，请不要回眸，我不在那里。我是黑夜中的一束星火，划破了无声的夜空。…….
+</div></div></div><div class="recent-post-item"><div class="post_cover left_radius"><a href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/" title="南宫魁的三重定义">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s3.ax1x.com/2021/01/07/seCLEq.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="南宫魁的三重定义"></a></div><div class="recent-post-info"><a class="article-title" href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/" title="南宫魁的三重定义">南宫魁的三重定义</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2020-09-16T16:00:00.000Z" title="发表于 2020-09-17 00:00:00">2020-09-17</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a></span></div><div class="content">“南宫魁”这个昵称从我脑海中迸发出来的那一个瞬间其实距今还并非很久远，但我希望它能够陪我度过更加漫长的人生。   
+其实最初选定“南宫魁”时的动机是很单纯的，说成是机缘巧合也不为过，后来胡思乱想的时候方才惊愕地发现这个名字可以与我有着如此千丝万缕的联系，经整理后可以大体上引申出三个定义：  
+七月兰秋，八月南宫 1-古人为了赋诗作词的意境之美，在语言学方面下了不小的功夫。向来有一月首阳，二月绀香，三月莺时，四月槐序，五月鸣蜩，六月季夏，七月兰秋，八月南宫……之说法，吾辈夏历生日即位八月初一，故取南宫在首，魁者则取初一之意，故称：南宫魁   
+南宫者，权也，衡也2-《史记·天官书》有云：南宫朱鸟：权、衡。衡，太微，三光之廷。又“轩辕为权，太微为衡”，张氏便发源于轩辕氏，黄帝之后裔；而太微位于北斗之南，寓意“北中之南”，与吾辈处境相仿，且其包含有室女、后发、狮子等星座，而吾辈正是室女座。  
+照耀世界的魁星 3-与之前的昵称有关。我曾用昵称为“第二颗北极星”（or Jelam·Whiter），而“魁”本意为魁星，同奎星，于是便形成了工整的对仗。南对北，宫对极，星对魁，北极星对南宫魁。同时， ...</div></div></div><div class="recent-post-item"><div class="post_cover right_radius"><a href="/2019/12/21/%E8%90%BD%E9%AD%84%E7%9A%84%E6%B3%A2%E9%9B%85%E5%B0%94/" title="落魄的波雅尔">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s3.ax1x.com/2021/01/07/sepjZq.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="落魄的波雅尔"></a></div><div class="recent-post-info"><a class="article-title" href="/2019/12/21/%E8%90%BD%E9%AD%84%E7%9A%84%E6%B3%A2%E9%9B%85%E5%B0%94/" title="落魄的波雅尔">落魄的波雅尔</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2019-12-20T16:00:00.000Z" title="发表于 2019-12-21 00:00:00">2019-12-21</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%9D%82%E6%96%87/">杂文</a></span></div><div class="content">这是我来到崇德A班的第一个星期，无论是从心理上还是从心理上，都感到无比的疲惫。      
+ 且先不说对于新环境的适应问题，壹贰班的同学们是相互认识的，我们都在同一师门下，亲密无间，没有什么你我之分。
+ 最近一周，我总感觉有诸多身体上的不适，起床时眼花、没有胃口；上午便饿的肚子生疼，然而瞪着手里的面包还是下不去口；中午午睡也睡不着，听音乐闹心，不听音乐也闹心；下午总是觉得四肢有酸胀感，而且越敲越疼；晚自习时总感觉胸闷，像是心脏着火一样。
+ 然而这些我仍可以忍受，毕竟高压环境下总是会发生剧烈的化学反应。可令我真正不安的是，“歧化”现象再度找上门来了。
+ 之前便也提到过“他”，那时“他”确实能帮我不少忙，可这次“他”让我遭受了不少麻烦。有时我闲着没事的时候就会莫名其妙的生气，看见谁都想骂，可我还是可以竭力控制住自己（上次对小学同学大发雷霆纯属意外）。有时面部的神态表情就会变得极度的狰狞，而这确实“吓”到了个别同学，在这一周时间里与“个别”同学的相处变得十分尴尬，尤其是在如此“挤”密的A班，目光偶然间碰撞在一起，是一个巨大的白眼，我就知道这肯定也是我之前造的孽了。
+ 可是，我的词典里真的不存 ...</div></div></div><div class="recent-post-item"><div class="post_cover left_radius"><a href="/2019/12/12/%E5%88%AB%E4%BA%86%EF%BC%8C%E2%80%9C%E5%B8%83%E5%B0%94%E4%B9%94%E4%BA%9A%E2%80%9D/" title="别了，“布尔乔亚”">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s3.ax1x.com/2021/01/05/sFlIsO.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="别了，“布尔乔亚”"></a></div><div class="recent-post-info"><a class="article-title" href="/2019/12/12/%E5%88%AB%E4%BA%86%EF%BC%8C%E2%80%9C%E5%B8%83%E5%B0%94%E4%B9%94%E4%BA%9A%E2%80%9D/" title="别了，“布尔乔亚”">别了，“布尔乔亚”</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2019-12-11T16:00:00.000Z" title="发表于 2019-12-12 00:00:00">2019-12-12</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a></span></div><div class="content">
+——致十二月不复存在的那些事物
+
+会议室内，气氛严肃而沉重，这使得本就寒冷的房间里徒增了一丝凉意。12月11日，这一天在第五中学校园内的某个角落中，“肉食者”的落槌声像是一发榴弹炮，它即将在24小时之内击碎两个班级，击穿一个时代。  
+消息总是要比行动快得多的，这是人类社会亘古不变的真理。从早晨起，二班就被令人窒息的乌云笼罩着，那其中包含着压抑、紧张、焦虑以及矛盾……“人人生而平等，他们从造物主那里获得了无法被剥夺的权利。”可当真到了这种时刻，每个人的心思又是很难彼此平等的。  
+“我们有两个计划：A计划是把年级前三十名汇聚到一起，组成新的一班；B计划是将两个试点班重组，并引入一名新同学，由成绩划分为崇德A、B班。前者由于多数人的反对，我们只能采用后者。”他们这样说。“社会总是在变革中不断进步和发展的，集体利益总是被要求高于个人利益的，而在前进的路上，必要的牺牲是在所难免的。”  
+下午，一、二班的“波雅尔”们被安排在报告厅开会，我们知晓这次改革运动对于整个高一年组，甚至整个第五中学的战略建设都具有深远的意义。可是，当不可一世的路易十六遭遇到全副武装的革命军时，他也难免会在瓦雷纳的夜 ...</div></div></div><div class="recent-post-item"><div class="post_cover right_radius"><a href="/2019/11/22/%E8%B4%B0%E9%9B%B6%E8%B4%B0%E8%B4%B0%EF%BC%8C%E7%94%B3%E6%B2%AA%EF%BC%88%E8%8A%82%E9%80%89%EF%BC%89/" title="贰零贰贰，申沪（节选）">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s3.ax1x.com/2021/01/05/sAku8g.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="贰零贰贰，申沪（节选）"></a></div><div class="recent-post-info"><a class="article-title" href="/2019/11/22/%E8%B4%B0%E9%9B%B6%E8%B4%B0%E8%B4%B0%EF%BC%8C%E7%94%B3%E6%B2%AA%EF%BC%88%E8%8A%82%E9%80%89%EF%BC%89/" title="贰零贰贰，申沪（节选）">贰零贰贰，申沪（节选）</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2019-11-21T16:00:00.000Z" title="发表于 2019-11-22 00:00:00">2019-11-22</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a></span></div><div class="content">申沪者，九州之名都也。处扬子江口岸，北通江淮，南抵闽浙，居东海之滨而亦可通川渝，实乃九霄恩赐之宝地也。  
+忆往昔之时，吴楚皆为南越之地，人烟稀少而不通礼乐，中原之士皆鄙之。然自汉末魏晋始，先有孙氏父兄教化黎庶，而后司马临建康治半壁江山。时逢五胡乱华之际，汉人皆渡江南迁，方有今日之秀丽江南也。余杭乃富族商贾之仙境，金陵亦为六朝天子倾爱之古都。  
+宋明之时，东海之滨渐为洲陆，是以唐古拉之山石聚沉此处之缘也。渔人往来，皆乘其便，实乃得天独厚之“扈”地，故名曰：申沪。清末洋夷屡窥此地，争相划分租借，设馆建场，数十载后，因其实为良港，后又有列强资助，故成天下第一都也，名曰：上海。纸醉金迷，奢靡浮华，故时人曰：十里洋场不夜天，灯红酒绿难自眠。
+</div></div></div><div class="recent-post-item"><div class="post_cover left_radius"><a href="/2019/11/08/%E2%80%9C%E6%AD%A7%E5%8C%96%E2%80%9D%E7%8E%B0%E8%B1%A1/" title="“歧化”现象">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s3.ax1x.com/2021/01/06/sVlNW9.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="“歧化”现象"></a></div><div class="recent-post-info"><a class="article-title" href="/2019/11/08/%E2%80%9C%E6%AD%A7%E5%8C%96%E2%80%9D%E7%8E%B0%E8%B1%A1/" title="“歧化”现象">“歧化”现象</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2019-11-07T16:00:00.000Z" title="发表于 2019-11-08 00:00:00">2019-11-08</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%9D%82%E8%AE%B0/">杂记</a></span></div><div class="content">今天是己亥年十月十三，我开始注意到它了。  
+最开始我只是以为那只是因为我情绪太激动了，毕竟我向来都是喜怒形于色的，不仅如此，有时还会把这种情绪夸大地表现出来。可是最近越来越频繁的从脑海中蹦出来的偏离了主义的异端想法却让我意识到了事实并非如此简单。  
+前几日我还是可以抑制住的，那些“贪婪”“嫉妒”“憎恨”“欺骗”的肮脏的想法，可最近事态愈发严重起来，我很难控制住这些想法，有时还会脱口而出，造成了不少麻烦；有时我还会使我本来要表达的意思掺杂有这种想法表达出来，尽管那不是我的本意（可那却又似乎是我的想法），或许是另一个它与我同居在这里，但我并不完全晓得。  
+心理学上是有这么一个名词叫人格分裂，但我又觉得那很难与我的经历相匹配，前者是随机的，而后者却是条件性的，甚至可以说是自发的和可控的，我暂且称之为“歧化”现象。  
+我不可以断定这是一件坏事，尽管它常常给我带来很多麻烦，排除脑中分泌多巴胺使我很爽这一点外，有它在的时候，我似乎拥有了一种平时所不具备的注意力和洞察力，明明是情绪特别激动的时候，内心却可以做到毫无波澜，这是其一：在这种情况下，我犹可以获得极佳的决策能力，对于处理较复杂又惹人 ...</div></div></div><div class="recent-post-item"><div class="post_cover right_radius"><a href="/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/" title="行者无疆">     <img class="post_bg" src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="http://r.photo.store.qq.com/psc?/V10iYwHX2HUyCf/45NBuzDIW489QBoVep5mcRe6gqiDUYlaCd3s338yudGvAiruz39rDoVDKlq*87RybjsGCp05lxK*7VGsQoODzJQNQ4eYv2DBM91nhjQK*Ns!/r" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="行者无疆"></a></div><div class="recent-post-info"><a class="article-title" href="/2019/09/16/%E8%A1%8C%E8%80%85%E6%97%A0%E7%96%86/" title="行者无疆">行者无疆</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2019-09-15T16:00:00.000Z" title="发表于 2019-09-16 00:00:00">2019-09-16</time></span><span class="article-meta"><span class="article-meta__separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%96%87%E7%AB%A0/">文章</a></span></div><div class="content">
+最初，没有人在意这场灾难，这不过是一场山火，一次旱灾，一个物种的灭绝，一座城市的消失。直到这场灾难和每个人息息相关。
+——题记
+
+
+
+你，是上天的恩赐，万物的灵长。你不知自己从何而来，欲与何往。但你坚信自己是世间的唯一，所以你一直在这广阔的天地间流浪。
+你走过非洲的一角，跨过尼罗河，翻过阿拉伯沙漠和大高加索，欧罗巴、亚细亚，到处都有你的身影。你走累了，便在一片土地上停下脚步，你亲切地称它为“母亲”，在它的怀抱里，朵朵“文明”之花悄然绽放。
+你仍在走，走在岁月的长河中，你是友善而勤劳的，宏伟的人间奇迹、庙宇城池，记叙了你辉煌的成就；无数的法典制度、艺术文学，讴歌了你壮丽的史诗。你又是贪婪而邪恶的，为获得更多的财富，你不惜用他人的尸骨与鲜血来灌溉泥土，将他人的劳动果实付之一炬。你的欲望远超过你的理性，正因如此，在你留下足迹的地方，既有繁荣的都市，又有凄凉的战场。
+或许，你因为一扇忘记关闭的城门而倾家荡产；或许，你因无法忍受窘迫的境地而选择继续流浪。你终将走向那片深邃的海洋，就像曾经越过高山与沙漠一样，是什么让你克服恐惧，选择了未知又危险的远方?若非真心惧怕着死亡，又怎会想在不朽之中寻求庇 ...</div></div></div><nav id="pagination"><div class="pagination"><span class="page-number current">1</span></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s1.ax1x.com/2022/03/21/qurw8J.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info__name">南宫魁</div><div class="author-info__description">这是一个所有人对所有人负责的世界，我们生活的每一个部分与他人同气连理，我们时间的每一个角落都与他人紧密相连，我们所见到所有悲伤，愤怒，失望，都来自于我们对自己生活中不公不义的纵容</div></div><div class="card-info-data"><div class="card-info-data-item is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">10</div></a></div><div class="card-info-data-item is-center"><a href="/tags/"><div class="headline">标签</div><div class="length-num">8</div></a></div><div class="card-info-data-item is-center"><a href="/categories/"><div class="headline">分类</div><div class="length-num">4</div></a></div></div><a class="button--animated" id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://music.163.com/#/user/home?id=383814892" target="_blank" title="网易云音乐"><i class="fas fa-music"></i></a><a class="social-icon" href="https://space.bilibili.com/31944782" target="_blank" title="Bilbili"><i class="fas fa-video"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn card-announcement-animation"></i><span>公告</span></div><div class="announcement_content">最新更新 《盛世的我们》下半年部分      2022/1/9</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/27/%E9%81%97%E4%BA%A7/" title="无题"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="无题"/></a><div class="content"><a class="title" href="/2026/12/27/%E9%81%97%E4%BA%A7/" title="无题">无题</a><time datetime="2026-12-27T13:37:39.886Z" title="发表于 2026-12-27 21:37:39">2026-12-27</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/27/%E6%98%9F%C2%B7%E7%81%AB/" title="无题"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="无题"/></a><div class="content"><a class="title" href="/2026/12/27/%E6%98%9F%C2%B7%E7%81%AB/" title="无题">无题</a><time datetime="2026-12-27T13:37:39.870Z" title="发表于 2026-12-27 21:37:39">2026-12-27</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/27/Catch-the-moment/" title="无题"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="无题"/></a><div class="content"><a class="title" href="/2026/12/27/Catch-the-moment/" title="无题">无题</a><time datetime="2026-12-27T13:37:39.821Z" title="发表于 2026-12-27 21:37:39">2026-12-27</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2021/12/26/%E5%A6%82%E6%9E%9C/" title="如果"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://v.booen.co/attachment/202007/1913/CIT-181656/5f13d565a9ee6.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="如果"/></a><div class="content"><a class="title" href="/2021/12/26/%E5%A6%82%E6%9E%9C/" title="如果">如果</a><time datetime="2021-12-25T16:00:00.000Z" title="发表于 2021-12-26 00:00:00">2021-12-26</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/" title="南宫魁的三重定义"><img src= "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=" data-lazy-src="https://s3.ax1x.com/2021/01/07/seCLEq.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="南宫魁的三重定义"/></a><div class="content"><a class="title" href="/2020/09/17/%E5%8D%97%E5%AE%AB%E9%AD%81%E7%9A%84%E4%B8%89%E9%87%8D%E5%AE%9A%E4%B9%89/" title="南宫魁的三重定义">南宫魁的三重定义</a><time datetime="2020-09-16T16:00:00.000Z" title="发表于 2020-09-17 00:00:00">2020-09-17</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline">
+            <i class="fas fa-folder-open"></i>
+            <span>分类</span>
+            
+            </div>
+            <ul class="card-category-list" id="aside-cat-list">
+            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%96%87%E7%AB%A0/"><span class="card-category-list-name">文章</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%9D%82%E6%96%87/"><span class="card-category-list-name">杂文</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%9D%82%E8%AE%B0/"><span class="card-category-list-name">杂记</span><span class="card-category-list-count">4</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E8%AF%97%E6%AD%8C/"><span class="card-category-list-name">诗歌</span><span class="card-category-list-count">1</span></a></li>
+            </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/%E4%BA%BA%E7%B1%BB%E6%96%87%E6%98%8E/" style="font-size: 1.1em; color: #999">人类文明</a> <a href="/tags/%E5%BE%81%E9%80%94/" style="font-size: 1.1em; color: #999">征途</a> <a href="/tags/%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B/" style="font-size: 1.5em; color: #99a9bf">心路历程</a> <a href="/tags/%E6%80%9D%E8%80%83/" style="font-size: 1.1em; color: #999">思考</a> <a href="/tags/%E6%98%B5%E7%A7%B0/" style="font-size: 1.1em; color: #999">昵称</a> <a href="/tags/%E6%A0%A1%E5%9B%AD%E6%97%A5%E5%B8%B8/" style="font-size: 1.3em; color: #99a1ac">校园日常</a> <a href="/tags/%E6%A2%A6%E6%83%B3/" style="font-size: 1.1em; color: #999">梦想</a> <a href="/tags/%E7%94%9F%E6%97%A5/" style="font-size: 1.1em; color: #999">生日</a></div></div><div class="card-widget card-archives"><div class="item-headline"><i class="fas fa-archive"></i><span>归档</span></div><ul class="card-archive-list"><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/12/"><span class="card-archive-list-date">十二月 2026</span><span class="card-archive-list-count">3</span></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2021/12/"><span class="card-archive-list-date">十二月 2021</span><span class="card-archive-list-count">1</span></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2020/09/"><span class="card-archive-list-date">九月 2020</span><span class="card-archive-list-count">1</span></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2019/12/"><span class="card-archive-list-date">十二月 2019</span><span class="card-archive-list-count">2</span></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2019/11/"><span class="card-archive-list-date">十一月 2019</span><span class="card-archive-list-count">2</span></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2019/09/"><span class="card-archive-list-date">九月 2019</span><span class="card-archive-list-count">1</span></a></li></ul></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2020 - 2026 By 南宫魁</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/instant.page/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload/dist/lazyload.iife.min.js"></script><div class="js-pjax"><script>function subtitleType () {
+  if (true) { 
+    var typed = new Typed("#subtitle", {
+      strings: "欢迎交流讨论&#44;小魁期待着你的留言！,Philosophers just interpret the world in different ways&#44;and the problem is to change it.".split(","),
+      startDelay: 300,
+      typeSpeed: 150,
+      loop: true,
+      backSpeed: 50
+    })
+  } else {
+    document.getElementById("subtitle").innerHTML = '欢迎交流讨论&#44;小魁期待着你的留言！'
+  }
+}
+
+if (true) {
+  if (typeof Typed === 'function') {
+    subtitleType()
+  } else {
+    getScript('https://cdn.jsdelivr.net/npm/typed.js/lib/typed.min.js').then(subtitleType)
+  }
+} else {
+  subtitleType()
+}</script></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
